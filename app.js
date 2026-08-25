@@ -1232,7 +1232,7 @@ function initVlcLinks() {
       event.preventDefault();
       window.location.href = `vlc://${playlistUrl}`;
       window.setTimeout(() => {
-        window.open(playlistUrl, "_blank", "noopener,noreferrer");
+        window.location.href = playlistUrl;
       }, 700);
     });
   });
