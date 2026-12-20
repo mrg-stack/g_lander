@@ -431,6 +431,10 @@ body.is-sorting {
   background: #1f8f4c;
 }
 
+.icon-link-dr {
+  background: #000000;
+}
+
 .icon-link-immich {
   background: #ffffff;
 }
