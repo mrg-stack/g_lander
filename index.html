@@ -47,11 +47,16 @@
     </div>
 
     <main class="page">
+      <!-- Budget shortcut kept for later:
+      <a class="icon-link icon-link-budget" data-no-favicon="true" href="https://docs.proton.me/u/1/sheet?mode=open&volumeId=lYEZIf0XVWHwk3YkPxmNYA&linkId=Y-3PbEetr2YSVXhCH70Mrw" target="_blank" rel="noopener noreferrer" aria-label="Budget" title="Budget">
+        <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/proton-sheets.svg" alt="Budget" class="icon-favicon" />
+      </a>
+      -->
       <!-- Quick launcher: icon-only links for frequent destinations. -->
       <nav class="quick-links" aria-label="Quick website links">
-        <!-- Budget -->
-        <a class="icon-link icon-link-budget" data-no-favicon="true" href="https://docs.proton.me/u/1/sheet?mode=open&volumeId=lYEZIf0XVWHwk3YkPxmNYA&linkId=Y-3PbEetr2YSVXhCH70Mrw" target="_blank" rel="noopener noreferrer" aria-label="Budget" title="Budget">
-          <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/proton-sheets.svg" alt="Budget" class="icon-favicon" />
+        <!-- Prisjagt -->
+        <a class="icon-link icon-link-prisjagt" data-no-favicon="true" href="https://www.prisjagt.dk/" target="_blank" rel="noopener noreferrer" aria-label="Prisjagt" title="Prisjagt">
+          <img src="logos/prisjagt.ico" alt="Prisjagt" class="icon-favicon" />
         </a>
         <!-- Immich -->
         <a class="icon-link icon-link-immich" data-no-favicon="true" href="http://harlock3.tail5caeba.ts.net:2283/photos" target="_blank" rel="noopener noreferrer" aria-label="Immich" title="Immich">
@@ -95,7 +100,7 @@
           <img src="https://rh-handhelds-content.nyc3.cdn.digitaloceanspaces.com/2023/09/cropped-retro-handhelds-gg-2-192x192.png" alt="Retro Handhelds" class="icon-favicon" />
         </a>
         <!-- YouTube -->
-        <a class="icon-link icon-link-youtube" data-no-favicon="true" href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+        <a class="icon-link icon-link-youtube" data-no-favicon="true" href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Search YouTube" aria-haspopup="dialog" aria-controls="youtube-search-dialog" title="Search YouTube">
           <img src="https://cdn.simpleicons.org/youtube/ff0000" alt="YouTube" class="icon-favicon" />
         </a>
       </nav>
@@ -108,6 +113,19 @@
         </button>
       </form>
     </main>
+
+    <dialog class="youtube-search-dialog" id="youtube-search-dialog" aria-labelledby="youtube-search-title">
+      <div class="youtube-search-header">
+        <h2 id="youtube-search-title">Search YouTube</h2>
+        <button class="youtube-search-close" type="button" aria-label="Close YouTube search">&times;</button>
+      </div>
+      <form class="search-bar youtube-search-form" action="https://www.youtube.com/results" method="GET" target="_blank" autocomplete="off">
+        <input id="youtube-search" name="search_query" type="text" placeholder="What do you want to watch?" aria-label="Search YouTube" pattern=".*\S.*" required />
+        <button type="submit" aria-label="Search YouTube">
+          <span class="bi bi-search" aria-hidden="true"></span>
+        </button>
+      </form>
+    </dialog>
 
     <!-- Behavior: favicon loading and desktop search auto-focus. -->
     <script src="app.js" defer></script>

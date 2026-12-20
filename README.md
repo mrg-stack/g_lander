@@ -5,6 +5,7 @@ A lightweight personal start page with:
 - Circular quick-launch links.
 - Automatic favicon loading for links without custom icons.
 - A DuckDuckGo search bar.
+- A YouTube shortcut that opens a search box and takes you directly to search results.
 
 RSS feed functionality is no longer part of this project.
 

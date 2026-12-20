@@ -13,6 +13,33 @@ function initSearchFocus() {
   searchInput.select();
 }
 
+function initYouTubeSearch() {
+  const dialog = document.getElementById("youtube-search-dialog");
+  const input = document.getElementById("youtube-search");
+  const closeButton = dialog.querySelector(".youtube-search-close");
+
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest(".icon-link-youtube");
+    if (!link || event.defaultPrevented || event.button !== 0 ||
+        event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+      return;
+    }
+
+    event.preventDefault();
+    dialog.showModal();
+    input.focus();
+  });
+
+  closeButton.addEventListener("click", () => dialog.close());
+  dialog.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      event.preventDefault();
+      event.stopPropagation();
+      dialog.close();
+    }
+  });
+}
+
 const DOMAIN_ACCENTS = {
   "dr.dk": "#000000",
   "nyheder.tv2.dk": "#ff0000",
@@ -1241,6 +1268,7 @@ function initVlcLinks() {
 window.addEventListener("DOMContentLoaded", () => {
   enableQuickLinkSorting();
   initSearchFocus();
+  initYouTubeSearch();
   initFavicons();
   initServiceMenu();
   initVlcLinks();

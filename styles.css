@@ -604,3 +604,68 @@ body.is-sorting {
 .search-bar .bi-search {
   font-size: 1.3rem;
 }
+
+.youtube-search-dialog {
+  box-sizing: border-box;
+  width: min(36rem, calc(100% - 2rem));
+  padding: 1.25rem;
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 1rem;
+  background: linear-gradient(180deg, #202840, #131829);
+  color: #eaf1ff;
+  box-shadow: 0 20px 42px rgba(0,0,0,0.35);
+}
+
+.youtube-search-dialog::backdrop {
+  background: rgba(8, 12, 22, 0.7);
+  backdrop-filter: blur(6px);
+}
+
+.youtube-search-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.youtube-search-header h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.youtube-search-close {
+  border: 0;
+  border-radius: 0.5rem;
+  background: rgba(255,255,255,0.08);
+  color: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  width: 2rem;
+  height: 2rem;
+  cursor: pointer;
+}
+
+.youtube-search-close:hover,
+.youtube-search-close:focus-visible {
+  background: rgba(255,255,255,0.2);
+}
+
+.youtube-search-form {
+  width: 100%;
+}
+
+.youtube-search-form input[type="text"] {
+  min-width: 0;
+  font-size: 16px;
+}
+
+.youtube-search-form button {
+  flex: 0 0 2.6rem;
+  background: #d90000;
+}
+
+.youtube-search-form button:hover,
+.youtube-search-form button:focus-visible {
+  background: #a90000;
+}
